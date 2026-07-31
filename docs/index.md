@@ -9,29 +9,29 @@ This site contains the full reference manual, module guide, runtime architecture
 ## 📚 Documentation Navigation
 
 ### **Core**
-- [Architecture Overview](architecture.md)
-- [Quickstart](quickstart.md)
-- [Module Guide](modules.md)
-- [Layer Guide](layers.md)
+- [Architecture Overview](01-architecture-overview.md)
+- [Quickstart](02-quickstart.md)
+- [Module Guide](03-modules.md)
+- [Layer Guide](04-layers.md)
 
 ### **Language**
-- [StratyxScript Reference](stratyxscript.md)
-- [Payload Semantics](payloads.md)
-- [Intent Routing](intents.md)
+- [StratyxScript Reference](05-stratyx-script-reference.md)
+- [Payload Semantics](06-payload-semantics.md)
+- [Intent Routing](07-intents-routing.md)
 
 ### **Runtime Systems**
-- [Temporal Engine](temporal.md)
-- [Provenance System](provenance.md)
-- [Runtime Lifecycle](lifecycle.md)
+- [Temporal Engine](08-temporal-engine.md)
+- [Provenance System](09-provenance-system.md)
+- [Runtime Lifecycle](10-runtime-lifecycle.md)
 
 ### **Examples**
-- [Example Pipelines](examples.md)
+- [Example Pipelines](11-examples.md)
 
 ### **Onboarding**
-- [Developer Guide](onboarding.md)
+- [Developer Guide](12-onboarding.md)
 
 ### **Download**
-- [📄 Full PDF Manual](../manual.pdf)
+- [📄 Full PDF Manual](Astryx%202.x%20Documentation.pdf)
 
 ---
 
