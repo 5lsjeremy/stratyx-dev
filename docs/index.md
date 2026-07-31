@@ -6,10 +6,6 @@ This site contains the full reference manual, module guide, runtime architecture
 
 ---
 
-<div style="display:flex; gap:2rem;">
-
-  <div style="flex:0 0 250px; border-right:1px solid #ddd; padding-right:1rem;">
-
 ## 📚 Documentation Navigation
 
 ### **Core**
@@ -37,9 +33,7 @@ This site contains the full reference manual, module guide, runtime architecture
 ### **Download**
 - [📄 Full PDF Manual](../manual.pdf)
 
-  </div>
-
-  <div style="flex:1; padding-left:1rem;">
+---
 
 ## 🚀 Welcome to Stratyx 2.x
 
@@ -48,16 +42,18 @@ This documentation covers everything you need to build robust, auditable, and hi
 
 ### 🔥 Highlights of Stratyx 2.x
 
-- **Declarative-first orchestration**
-- **Intent-driven routing graph**
-- **Deterministic temporal model (wall, logical, causal)**
-- **Cryptographic provenance ledger**
-- **Unified payload envelope with schema versioning**
-- **Async + streaming module execution**
-- **Zero-downtime hot reload**
-- **Typed StratyxScript for routing, filtering, and queries**
+- Declarative-first orchestration
+- Intent-driven routing graph
+- Deterministic temporal model (wall, logical, causal)
+- Cryptographic provenance ledger
+- Unified payload envelope with schema versioning
+- Async + streaming module execution
+- Zero-downtime hot reload
+- Typed StratyxScript for routing, filtering, and queries
 
-### 🧭 Getting Started
+---
+
+## 🧭 Getting Started
 
 If you're new to Stratyx, begin with:
 
@@ -67,7 +63,9 @@ If you're new to Stratyx, begin with:
 
 These three sections will give you everything you need to scaffold your first Stratyx project.
 
-### 🛠️ Developer Workflow
+---
+
+## 🛠️ Developer Workflow
 
 Stratyx provides a full CLI and runtime toolchain:
 
@@ -77,7 +75,9 @@ Stratyx provides a full CLI and runtime toolchain:
 - `stratyx qsl` — interactive StratyxScript REPL
 - `stratyx build` — production bundling
 
-### 📦 Repository Structure
+---
+
+## 📦 Repository Structure
 
 A typical Stratyx project includes:
 
